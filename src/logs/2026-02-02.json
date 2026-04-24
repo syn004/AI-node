@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-02-02T07:52:48.179Z",
+  "type": "realtime_voice_dialogue",
+  "client": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "ip": "::1"
+  },
+  "content": {
+    "event": "conversation",
+    "user_speech_text": "好期没那么快了。",
+    "ai_response": "看起来您的句子可能有些不清楚，您是想说“好期待，但没那么快了”吗？或者您有其他的意思？能否请您再详细说明一下，这样我才能更好地帮助到您。"
+  }
+}

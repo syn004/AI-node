@@ -1,0 +1,12 @@
+{
+  "ignore": [
+    "*.test.js",
+    "fixtures/*",
+    "logs/*",
+    "temp/*",
+    "public/*",
+    "*.wav",
+    "*.mp3",
+    "*.pcm"
+  ]
+}

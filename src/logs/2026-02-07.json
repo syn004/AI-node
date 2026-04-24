@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-02-07T03:28:13.940Z",
+  "type": "realtime_voice_dialogue",
+  "client": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "ip": "::ffff:127.0.0.1"
+  },
+  "content": {
+    "event": "conversation",
+    "user_speech_text": "好了，看电视吧。",
+    "ai_response": "好的，看电视是一个不错的放松方式。您想看什么类型的节目呢？是电视剧、电影、综艺节目还是纪录片？或者您有特别想看的某一部作品？如果需要推荐，我也可以根据您的喜好提供一些建议。"
+  }
+}

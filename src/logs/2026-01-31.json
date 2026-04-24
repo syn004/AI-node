@@ -1,0 +1,13 @@
+{
+  "timestamp": "2026-01-31T04:33:39.946Z",
+  "type": "realtime_voice_dialogue",
+  "client": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "ip": "::1"
+  },
+  "content": {
+    "event": "conversation",
+    "user_speech_text": "啊，我另外自己拍的。",
+    "ai_response": "明白了，您是说您自己另外拍了一些照片或视频。如果您需要对这些照片或视频进行处理、分享或者有其他相关的需求，请告诉我更多的细节，我会尽力帮到您！如果还有其他方面的问题，也欢迎随时向我咨询。"
+  }
+}

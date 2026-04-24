@@ -1,0 +1,11 @@
+{
+  "timestamp": "2026-01-30T09:46:17.989Z",
+  "type": "voice_tts_only",
+  "client": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "ip": "::1"
+  },
+  "content": {
+    "text_to_speech": "尊敬的先生，请问您需要什么帮助？"
+  }
+}

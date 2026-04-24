@@ -1,0 +1,18 @@
+{
+  "timestamp": "2026-01-29T07:29:18.406Z",
+  "type": "text_chat",
+  "client": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",
+    "ip": "::1"
+  },
+  "content": {
+    "user_query": "你好",
+    "ai_response": "你好！有什么我可以帮助你的吗？",
+    "tokens": {
+      "input_tokens": 9,
+      "output_tokens": 8,
+      "cached_tokens": 0,
+      "total_tokens": 17
+    }
+  }
+}
